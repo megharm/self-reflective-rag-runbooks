@@ -1,0 +1,6 @@
+[
+  {"question": "Rx power on a line port dropped suddenly yesterday. What should I check first?", "must_cite": "low_rx_power.md"},
+  {"question": "Pre-FEC BER is climbing but post-FEC is clean. What do I look at?", "must_cite": "high_ber.md"},
+  {"question": "The amp shows input loss. Is the amplifier broken?", "must_cite": "amplifier_failure.md"},
+  {"question": "How do I reset my email password?", "must_cite": null}
+]

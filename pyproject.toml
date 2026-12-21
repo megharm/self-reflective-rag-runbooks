@@ -1,0 +1,28 @@
+[project]
+name = "self-reflective-rag-runbooks"
+version = "0.1.0"
+description = "Self-reflective RAG agent (LangGraph) that answers optical network troubleshooting questions from runbooks: grades retrieved context, rewrites queries, checks answers are grounded."
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+  "langgraph>=0.6",
+  "langchain-core>=0.3",
+  "langchain-openai>=0.3",
+  "pydantic>=2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "numpy"]
+
+[project.scripts]
+runbook-rag = "runbook_rag.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "tests"]
